@@ -1,3 +1,12 @@
+# 1.0.15
+
+Changes since 1.0.12, the previous RubyGems release:
+
+* Update a record by ID with `Table.update(id, fields, options)` in a single request (#103).
+* Set `Airrecord::Client.api_uri` to use a custom Airtable API endpoint (#117).
+* `Table.find(nil)` raises `ArgumentError` before making an API request (#119).
+* Document personal access tokens and using a table ID in place of a table name (#101, #116).
+
 # 1.0.11
 
 * Switch back to default Faraday encoder and change list-records call to POST
